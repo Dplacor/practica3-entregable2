@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=Whale
+comment0.text=\r\n\ David\ Pla\ Cort\u00E9s\ \r\n\ Pavel\ Naumov\ Mogylko\r\n\ La\ ballena\ se\ mueve\ igual\ de\ r\u00E1pido\ que\ el\ cangrejo,\ cambia\ de\ direcci\u00F3n\ muy\ de\ vez\ en\ cuando\ y\ si\ se\ choca\ con\ el\ borde\ del\ escenario\ se\ da\ la\ vuelta\r\n\ Si\ choca\ con\ el\ cangrejo\ te\ come\ y\ pierdes,\ hace\ un\ sonido\r\n\ Si\ choca\ con\ un\ gusano\ se\ lo\ come\ y\ hace\ el\ mismo\ sonido\r\n\ El\ sonido\ es\ el\ de\ una\ aspiradora,\ porque\ las\ ballenas\ aspiran\ krill\ \:)\r\n
+comment1.params=
+comment1.target=void\ act()
+comment2.params=
+comment2.target=void\ grow()
+numComments=3

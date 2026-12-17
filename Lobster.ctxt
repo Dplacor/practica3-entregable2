@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=Lobster
+comment0.text=\r\n\ David\ Pla\ Cort\u00E9s\r\n\ Pavel\ Naumov\ Mogylko\r\n\ La\ langosta\ se\ mueve\ un\ poco\ m\u00E1s\ r\u00E1pido\ que\ el\ cangrejo,\ cambia\ de\ direcci\u00F3n\ muy\ de\ vez\ en\ cuando\ y\ si\ se\ choca\ con\ el\ borde\ del\ escenario\ se\ da\ la\ vuelta\r\n\ Si\ choca\ con\ el\ cangrejo\ te\ come\ y\ pierdes,\ hace\ un\ sonido\r\n\ Si\ choca\ con\ un\ gusano\ se\ lo\ come\ y\ aumenta\ el\ contador\ de\ la\ langosta\r\n
+comment1.params=
+comment1.target=void\ act()
+numComments=2
